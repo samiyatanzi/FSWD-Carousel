@@ -1,0 +1,43 @@
+
+.container{
+	margin:0 auto;
+	width:90%;
+	overflow:hidden;
+	font-size: 16px;
+	
+}
+.logo{
+	width:16%;
+	float:left;
+}
+.width1{
+	width:100%;
+}
+.menu{
+	width:70%;
+	float:right;
+}
+
+.menu ul{
+	display:flex;
+	list-style:none;
+	float:right;
+}
+.menu ul li{
+	float:left;
+}
+.menu ul li a{
+	margin:0 38px;
+	display: inline-block;
+	color:blue;
+	text-decoration:none;
+	text-transform:uppercase;
+	border-bottom:1px solid transparent;
+	transition:linear .40s;
+}
+.menu ul li:last-child a{
+	margin-right:0;
+}
+.menu ul li a:hover{
+	border-bottom:1px solid skyblue;
+}
